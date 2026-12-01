@@ -1,7 +1,7 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'Atlas Mori — Motion Designer for SaaS, AI & Web3',
+  title: 'Sumit Lohar — Motion Designer for SaaS, AI & Web3',
   description: 'Cinematic motion graphics & product films crafted for ambitious SaaS, AI and Web3 brands.',
 };
 
