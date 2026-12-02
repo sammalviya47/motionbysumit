@@ -22,6 +22,8 @@ const LINKS = [
 export default function ResumePage() {
   return (
     <main className="min-h-screen bg-[#060606] text-white">
+      {/* The main site hides the native cursor for its custom one; bring it back here */}
+      <style>{`html, body, *, *::before, *::after { cursor: auto !important; } a, button { cursor: pointer !important; }`}</style>
       <header className="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-white/10 bg-[#060606]/85 px-5 py-3 backdrop-blur">
         <a href="https://www.motionbysumit.com" className="text-xs font-medium uppercase tracking-[0.2em] text-white/80 hover:text-white">
           ● Sumit Lohar
